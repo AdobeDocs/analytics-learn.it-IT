@@ -34,11 +34,9 @@ topic_v2:
     internal-label: Personalization
 source-git-commit: 677e5a22dab92be7ff021c8410525b9091975aef
 workflow-type: tm+mt
-source-wordcount: 1269
+source-wordcount: '1269'
 ht-degree: 100%
-
 ---
-
 # Differenze tra il generatore di segmenti e i segmenti rapidi in Analysis Workspace
 
 I segmenti possono essere uno degli strumenti più potenti del tuo kit di analisi dei dati. Scopri le differenze tra l’utilizzo del generatore di segmenti e i segmenti rapidi in Analysis Workspace per migliorare l’efficienza.
